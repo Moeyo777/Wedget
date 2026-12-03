@@ -1,0 +1,186 @@
+    0.00s 시작 fixed=true capturable=false exit=1200s
+    0.15s DWM 테두리 끄기 HRESULT: border 0x0, corner 0x0, 프레임 확장 0 0x0, NC 렌더링 끔 0x0
+    0.15s 서브클래스 1 | 창 560x240 클라이언트 560x240
+    0.15s SetWindowDisplayAffinity(EXCLUDEFROMCAPTURE) = 1
+    0.15s hwnd 찾음, DPI 배율 1 | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 false
+   10.00s [10초] 프레임 5 | CPU 155ms | 작업 집합 80.6MB, 전용 77.9MB
+   20.00s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.6MB, 전용 77.9MB
+   30.00s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.6MB, 전용 77.9MB
+   40.00s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.6MB, 전용 77.8MB
+   50.00s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.6MB, 전용 77.8MB
+   60.00s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.6MB, 전용 77.8MB
+   70.00s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.5MB, 전용 77.7MB
+   80.00s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.6MB, 전용 77.7MB
+   90.00s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.6MB, 전용 77.7MB
+  100.00s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.6MB, 전용 77.7MB
+  110.00s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.6MB, 전용 77.7MB
+  120.00s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.6MB, 전용 77.7MB
+  130.00s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.3MB, 전용 77.3MB
+  140.00s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.3MB, 전용 77.3MB
+  150.01s [10초] 프레임 0 | CPU 16ms | 작업 집합 80.3MB, 전용 77.3MB
+  160.01s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.3MB, 전용 77.3MB
+  170.01s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.3MB, 전용 77.3MB
+  180.01s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.3MB, 전용 77.3MB
+  190.01s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.3MB, 전용 77.3MB
+  200.01s [10초] 프레임 0 | CPU 16ms | 작업 집합 80.3MB, 전용 77.3MB
+  210.01s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.3MB, 전용 77.3MB
+  220.01s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.3MB, 전용 77.3MB
+  230.01s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.3MB, 전용 77.3MB
+  240.01s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.3MB, 전용 77.3MB
+  250.01s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.3MB, 전용 77.3MB
+  260.01s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.3MB, 전용 77.3MB
+  270.01s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.3MB, 전용 77.3MB
+  280.01s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.3MB, 전용 77.3MB
+  290.01s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.3MB, 전용 77.3MB
+  300.01s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.6MB, 전용 77.5MB
+  310.01s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.6MB, 전용 77.5MB
+  320.01s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.6MB, 전용 77.5MB
+  330.01s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.6MB, 전용 77.5MB
+  340.01s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.7MB, 전용 77.5MB
+  350.01s [10초] 프레임 0 | CPU 15ms | 작업 집합 80.7MB, 전용 77.6MB
+  360.01s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.7MB, 전용 77.6MB
+  370.01s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.9MB, 전용 78.0MB
+  380.01s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.9MB, 전용 78.0MB
+  390.01s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.9MB, 전용 78.0MB
+  400.01s [10초] 프레임 0 | CPU 16ms | 작업 집합 80.9MB, 전용 78.0MB
+  410.01s [10초] 프레임 0 | CPU 15ms | 작업 집합 80.8MB, 전용 76.1MB
+  416.45s 펼치기: 클릭 직후 포그라운드였나 true(false면 NOACTIVATE 동작) | SetForegroundWindow=1 | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  416.71s 애니메이션 끝: 프레임 27, 평균 9.6ms(≈104fps), 최대 17.0ms | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  417.08s 접기(패널 클릭) | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  417.34s 애니메이션 끝: 프레임 17, 평균 14.9ms(≈67fps), 최대 17.3ms | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  417.60s 펼치기: 클릭 직후 포그라운드였나 true(false면 NOACTIVATE 동작) | SetForegroundWindow=1 | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  417.85s 애니메이션 끝: 프레임 17, 평균 14.8ms(≈68fps), 최대 16.9ms | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  418.13s 접기(패널 클릭) | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  418.38s 애니메이션 끝: 프레임 17, 평균 14.8ms(≈67fps), 최대 17.0ms | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  418.62s 펼치기: 클릭 직후 포그라운드였나 true(false면 NOACTIVATE 동작) | SetForegroundWindow=1 | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  418.88s 애니메이션 끝: 프레임 17, 평균 14.9ms(≈67fps), 최대 17.3ms | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  419.74s 접기(패널 클릭) | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  420.01s 애니메이션 끝: 프레임 167, 평균 1.6ms(≈626fps), 최대 17.7ms | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  420.01s [10초] 프레임 415 | CPU 313ms | 작업 집합 86.5MB, 전용 81.8MB
+  428.20s 펼치기: 클릭 직후 포그라운드였나 true(false면 NOACTIVATE 동작) | SetForegroundWindow=1 | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  428.41s 접기(비활성화) | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 false
+  428.67s 애니메이션 끝: 프레임 21, 평균 12.4ms(≈81fps), 최대 17.7ms | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 false
+  428.97s 펼치기: 클릭 직후 포그라운드였나 false(false면 NOACTIVATE 동작) | SetForegroundWindow=1 | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  429.22s 애니메이션 끝: 프레임 128, 평균 2.0ms(≈505fps), 최대 18.2ms | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  429.44s 접기(비활성화) | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 false
+  429.70s 애니메이션 끝: 프레임 18, 평균 26.3ms(≈38fps), 최대 217.3ms | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 false
+  430.01s [10초] 프레임 659 | CPU 640ms | 작업 집합 85.8MB, 전용 81.4MB
+  440.01s [10초] 프레임 0 | CPU 0ms | 작업 집합 85.8MB, 전용 81.4MB
+  440.78s 펼치기: 클릭 직후 포그라운드였나 false(false면 NOACTIVATE 동작) | SetForegroundWindow=1 | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  441.05s 애니메이션 끝: 프레임 21, 평균 12.8ms(≈78fps), 최대 17.6ms | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  441.67s 접기(패널 클릭) | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  441.93s 애니메이션 끝: 프레임 183, 평균 1.4ms(≈710fps), 최대 17.0ms | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  450.01s [10초] 프레임 321 | CPU 235ms | 작업 집합 86.1MB, 전용 81.4MB
+  450.67s 펼치기: 클릭 직후 포그라운드였나 false(false면 NOACTIVATE 동작) | SetForegroundWindow=1 | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  450.93s 애니메이션 끝: 프레임 18, 평균 14.3ms(≈70fps), 최대 16.9ms | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  451.47s 접기(패널 클릭) | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  451.74s 애니메이션 끝: 프레임 134, 평균 2.0ms(≈502fps), 최대 16.9ms | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  460.02s [10초] 프레임 354 | CPU 344ms | 작업 집합 86.3MB, 전용 81.4MB
+  470.02s [10초] 프레임 0 | CPU 0ms | 작업 집합 85.7MB, 전용 80.8MB
+  475.91s 펼치기: 클릭 직후 포그라운드였나 false(false면 NOACTIVATE 동작) | SetForegroundWindow=1 | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  476.16s 애니메이션 끝: 프레임 115, 평균 2.2ms(≈456fps), 최대 16.8ms | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  476.27s 접기(비활성화) | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 false
+  476.52s 애니메이션 끝: 프레임 114, 평균 2.9ms(≈340fps), 최대 85.0ms | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 false
+  476.68s 펼치기: 클릭 직후 포그라운드였나 false(false면 NOACTIVATE 동작) | SetForegroundWindow=1 | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  476.92s 접기(비활성화) | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 false
+  477.17s 애니메이션 끝: 프레임 137, 평균 1.8ms(≈546fps), 최대 17.3ms | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 false
+  477.31s 펼치기: 클릭 직후 포그라운드였나 false(false면 NOACTIVATE 동작) | SetForegroundWindow=1 | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  477.54s 접기(비활성화) | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 false
+  477.79s 애니메이션 끝: 프레임 126, 평균 2.1ms(≈486fps), 최대 17.2ms | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 false
+  478.06s 펼치기: 클릭 직후 포그라운드였나 false(false면 NOACTIVATE 동작) | SetForegroundWindow=1 | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  478.31s 접기(비활성화) | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 false
+  478.57s 애니메이션 끝: 프레임 21, 평균 13.0ms(≈77fps), 최대 17.4ms | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 false
+  480.02s [10초] 프레임 1551 | CPU 1078ms | 작업 집합 86.3MB, 전용 81.5MB
+  490.02s [10초] 프레임 0 | CPU 0ms | 작업 집합 86.3MB, 전용 81.5MB
+  498.55s 펼치기: 클릭 직후 포그라운드였나 false(false면 NOACTIVATE 동작) | SetForegroundWindow=1 | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  498.81s 애니메이션 끝: 프레임 209, 평균 1.2ms(≈808fps), 최대 17.3ms | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  499.11s 접기(비활성화) | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 false
+  499.36s 애니메이션 끝: 프레임 18, 평균 30.6ms(≈33fps), 최대 294.8ms | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 false
+  499.73s 펼치기: 클릭 직후 포그라운드였나 false(false면 NOACTIVATE 동작) | SetForegroundWindow=1 | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  499.98s 애니메이션 끝: 프레임 142, 평균 1.8ms(≈564fps), 최대 17.1ms | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  500.02s [10초] 프레임 720 | CPU 359ms | 작업 집합 86.3MB, 전용 81.5MB
+  500.12s 접기(비활성화) | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 false
+  500.38s 애니메이션 끝: 프레임 18, 평균 18.6ms(≈54fps), 최대 79.0ms | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 false
+  500.74s 펼치기: 클릭 직후 포그라운드였나 false(false면 NOACTIVATE 동작) | SetForegroundWindow=1 | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  500.97s 접기(비활성화) | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 false
+  501.23s 애니메이션 끝: 프레임 17, 평균 15.1ms(≈66fps), 최대 17.4ms | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 false
+  501.59s 펼치기: 클릭 직후 포그라운드였나 false(false면 NOACTIVATE 동작) | SetForegroundWindow=1 | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  501.85s 애니메이션 끝: 프레임 120, 평균 2.1ms(≈469fps), 최대 18.3ms | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  501.87s 접기(비활성화) | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 false
+  502.13s 애니메이션 끝: 프레임 18, 평균 15.5ms(≈65fps), 최대 21.9ms | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 false
+  502.55s 펼치기: 클릭 직후 포그라운드였나 false(false면 NOACTIVATE 동작) | SetForegroundWindow=1 | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  502.76s 접기(비활성화) | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 false
+  503.01s 애니메이션 끝: 프레임 18, 평균 14.5ms(≈69fps), 최대 17.2ms | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 false
+  503.39s 펼치기: 클릭 직후 포그라운드였나 false(false면 NOACTIVATE 동작) | SetForegroundWindow=1 | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  503.64s 애니메이션 끝: 프레임 200, 평균 1.3ms(≈786fps), 최대 16.9ms | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  503.76s 접기(비활성화) | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 false
+  504.01s 애니메이션 끝: 프레임 17, 평균 14.9ms(≈67fps), 최대 17.4ms | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 false
+  504.42s 펼치기: 클릭 직후 포그라운드였나 false(false면 NOACTIVATE 동작) | SetForegroundWindow=1 | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  504.67s 애니메이션 끝: 프레임 179, 평균 1.4ms(≈705fps), 최대 17.7ms | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  504.84s 접기(비활성화) | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 false
+  505.09s 애니메이션 끝: 프레임 18, 평균 23.3ms(≈43fps), 최대 166.3ms | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 false
+  510.02s [10초] 프레임 1388 | CPU 1329ms | 작업 집합 86.3MB, 전용 81.5MB
+  520.02s [10초] 프레임 0 | CPU 0ms | 작업 집합 86.3MB, 전용 81.5MB
+  527.50s 펼치기: 클릭 직후 포그라운드였나 false(false면 NOACTIVATE 동작) | SetForegroundWindow=1 | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  527.75s 애니메이션 끝: 프레임 69, 평균 3.7ms(≈273fps), 최대 16.9ms | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  528.11s 접기(패널 클릭) | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  528.37s 애니메이션 끝: 프레임 17, 평균 14.9ms(≈67fps), 최대 17.2ms | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  528.53s 펼치기: 클릭 직후 포그라운드였나 true(false면 NOACTIVATE 동작) | SetForegroundWindow=1 | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  528.78s 애니메이션 끝: 프레임 17, 평균 14.8ms(≈68fps), 최대 16.9ms | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  528.91s 접기(패널 클릭) | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  529.17s 애니메이션 끝: 프레임 20, 평균 13.0ms(≈77fps), 최대 17.3ms | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  529.18s 펼치기: 클릭 직후 포그라운드였나 true(false면 NOACTIVATE 동작) | SetForegroundWindow=1 | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  529.43s 애니메이션 끝: 프레임 19, 평균 13.2ms(≈76fps), 최대 17.1ms | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  529.46s 접기(패널 클릭) | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  529.71s 애니메이션 끝: 프레임 17, 평균 14.7ms(≈68fps), 최대 17.1ms | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  529.87s 펼치기: 클릭 직후 포그라운드였나 true(false면 NOACTIVATE 동작) | SetForegroundWindow=1 | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  530.02s [10초] 프레임 403 | CPU 374ms | 작업 집합 86.3MB, 전용 81.5MB
+  530.12s 애니메이션 끝: 프레임 19, 평균 13.3ms(≈75fps), 최대 17.0ms | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  530.18s 접기(패널 클릭) | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  530.39s 펼치기: 클릭 직후 포그라운드였나 true(false면 NOACTIVATE 동작) | SetForegroundWindow=1 | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  530.64s 접기(패널 클릭) | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  530.89s 애니메이션 끝: 프레임 17, 평균 14.8ms(≈68fps), 최대 16.9ms | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  531.04s 펼치기: 클릭 직후 포그라운드였나 true(false면 NOACTIVATE 동작) | SetForegroundWindow=1 | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  531.30s 애니메이션 끝: 프레임 20, 평균 12.9ms(≈77fps), 최대 17.3ms | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  531.36s 접기(패널 클릭) | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  531.60s 펼치기: 클릭 직후 포그라운드였나 true(false면 NOACTIVATE 동작) | SetForegroundWindow=1 | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  531.83s 접기(패널 클릭) | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  532.09s 애니메이션 끝: 프레임 17, 평균 15.0ms(≈67fps), 최대 17.2ms | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  532.30s 펼치기: 클릭 직후 포그라운드였나 true(false면 NOACTIVATE 동작) | SetForegroundWindow=1 | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  532.56s 애니메이션 끝: 프레임 17, 평균 14.9ms(≈67fps), 최대 17.0ms | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  532.87s 접기(패널 클릭) | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  533.12s 애니메이션 끝: 프레임 17, 평균 14.8ms(≈67fps), 최대 17.2ms | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  533.39s 펼치기: 클릭 직후 포그라운드였나 true(false면 NOACTIVATE 동작) | SetForegroundWindow=1 | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  533.64s 애니메이션 끝: 프레임 17, 평균 14.9ms(≈67fps), 최대 17.3ms | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  533.76s 접기(패널 클릭) | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  534.03s 애니메이션 끝: 프레임 20, 평균 13.3ms(≈75fps), 최대 17.3ms | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  534.06s 펼치기: 클릭 직후 포그라운드였나 true(false면 NOACTIVATE 동작) | SetForegroundWindow=1 | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  534.31s 애니메이션 끝: 프레임 17, 평균 14.9ms(≈67fps), 최대 17.2ms | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  534.69s 접기(패널 클릭) | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  534.95s 애니메이션 끝: 프레임 130, 평균 2.0ms(≈507fps), 최대 16.9ms | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  540.02s [10초] 프레임 386 | CPU 485ms | 작업 집합 86.3MB, 전용 81.5MB
+  550.02s [10초] 프레임 0 | CPU 0ms | 작업 집합 86.3MB, 전용 81.5MB
+  558.02s 펼치기: 클릭 직후 포그라운드였나 false(false면 NOACTIVATE 동작) | SetForegroundWindow=1 | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  558.28s 애니메이션 끝: 프레임 18, 평균 14.4ms(≈69fps), 최대 17.6ms | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  558.85s 접기(패널 클릭) | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  559.10s 애니메이션 끝: 프레임 17, 평균 14.8ms(≈68fps), 최대 16.9ms | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  559.38s 펼치기: 클릭 직후 포그라운드였나 true(false면 NOACTIVATE 동작) | SetForegroundWindow=1 | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  559.64s 애니메이션 끝: 프레임 17, 평균 14.8ms(≈67fps), 최대 16.9ms | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  559.90s 접기(패널 클릭) | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  560.02s [10초] 프레임 271 | CPU 171ms | 작업 집합 86.3MB, 전용 81.5MB
+  560.16s 애니메이션 끝: 프레임 127, 평균 2.0ms(≈495fps), 최대 17.1ms | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  570.02s [10초] 프레임 17 | CPU 125ms | 작업 집합 86.3MB, 전용 81.5MB
+  580.02s [10초] 프레임 0 | CPU 0ms | 작업 집합 86.3MB, 전용 81.5MB
+  590.02s [10초] 프레임 0 | CPU 0ms | 작업 집합 86.3MB, 전용 81.5MB
+  600.02s [10초] 프레임 0 | CPU 0ms | 작업 집합 86.3MB, 전용 81.6MB
+  610.02s [10초] 프레임 0 | CPU 0ms | 작업 집합 86.3MB, 전용 81.6MB
+  613.20s 펼치기: 클릭 직후 포그라운드였나 false(false면 NOACTIVATE 동작) | SetForegroundWindow=1 | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  613.46s 애니메이션 끝: 프레임 134, 평균 2.0ms(≈511fps), 최대 17.3ms | ex=0x00000198 TOPMOST O TOOLWINDOW O NOACTIVATE X APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  614.22s 접기(비활성화) | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 false
+  614.47s 애니메이션 끝: 프레임 18, 평균 56.2ms(≈18fps), 최대 760.1ms | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 true
+  620.02s [10초] 프레임 290 | CPU 298ms | 작업 집합 86.4MB, 전용 81.7MB
+  630.02s [10초] 프레임 0 | CPU 0ms | 작업 집합 86.4MB, 전용 81.7MB
+  640.02s [10초] 프레임 0 | CPU 0ms | 작업 집합 86.4MB, 전용 81.7MB
+  650.02s [10초] 프레임 0 | CPU 0ms | 작업 집합 86.4MB, 전용 81.7MB
+  660.02s [10초] 프레임 0 | CPU 0ms | 작업 집합 86.4MB, 전용 81.7MB
+  670.02s [10초] 프레임 0 | CPU 0ms | 작업 집합 86.4MB, 전용 81.7MB

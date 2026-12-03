@@ -1,0 +1,48 @@
+# wedget v1. 빌드 가정: ../BUILD-ASSUMPTIONS.md, 창 레시피 근거: ../research/0015-transparent-window-measurement.md
+# 의존성은 로컬 캐시로만 빌드한다(cargo build --offline). eframe은 레시피가 내부 동작에 기대므로 버전 고정.
+[package]
+name = "wedget"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+eframe = { version = "=0.37.0", default-features = false, features = ["glow", "default_fonts", "accesskit"] }
+# 설정 파일(config.json)과 날씨 응답 읽기. keydeck과 같은 버전(로컬 캐시).
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = [
+  "Win32_Foundation",
+  "Win32_Globalization",
+  "Win32_Graphics_Dwm",
+  "Win32_Graphics_Gdi",
+  "Win32_Security",
+  "Win32_System_Diagnostics_Debug",
+  "Win32_System_Power",
+  "Win32_System_SystemInformation",
+  "Win32_System_Threading",
+  "Win32_UI_Accessibility",
+  "Win32_UI_Controls",
+  "Win32_UI_Controls_Dialogs",
+  "Win32_UI_Shell",
+  "Win32_UI_WindowsAndMessaging",
+] }
+# 지금 재생 중(GSMTC)과 앨범아트 디코딩은 WinRT라 windows 크레이트가 필요하다.
+windows = { version = "=0.62.2", features = [
+  "Foundation", "Foundation_Collections", "Graphics_Imaging", "Media_Control", "Storage_Streams",
+  # 날씨: Open-Meteo HTTPS 요청(WinRT HttpClient, 새 크레이트 없이).
+  "Web_Http", "Web_Http_Filters",
+  # 날씨 위치 자동(사용자 승인 2026-12-01): Windows 위치 서비스, 대략적인 좌표만.
+  "Devices_Geolocation",
+  # 즐겨찾는 앱 아이콘(탐색기와 같은 아이콘).
+  "Win32_Graphics_Gdi", "Win32_UI_Shell",
+  # 라이브 막대: 스피커 출력 크기만 읽는다(녹음 아님).
+  "Win32_Media_Audio", "Win32_Media_Audio_Endpoints", "Win32_System_Com", "Win32_System_Com_StructuredStorage", "Win32_System_Variant",
+] }
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true

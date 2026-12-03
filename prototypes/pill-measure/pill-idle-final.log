@@ -1,0 +1,11 @@
+    0.00s 시작 fixed=false capturable=false exit=300s
+    0.15s DWM 테두리 끄기 HRESULT: border 0x0, corner 0x0, 프레임 확장 0 0x0, NC 렌더링 끔 0x0
+    0.15s 서브클래스 1 | 창 180x34 클라이언트 180x34
+    0.15s SetWindowDisplayAffinity(EXCLUDEFROMCAPTURE) = 1
+    0.15s hwnd 찾음, DPI 배율 1 | ex=0x08000198 TOPMOST O TOOLWINDOW O NOACTIVATE O APPWINDOW X LAYERED X | affinity 0x11 | 포그라운드 false
+   10.00s [10초] 프레임 5 | CPU 187ms | 작업 집합 80.4MB, 전용 76.9MB
+   20.00s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.4MB, 전용 76.9MB
+   30.00s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.4MB, 전용 76.9MB
+   40.00s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.5MB, 전용 76.8MB
+   50.00s [10초] 프레임 0 | CPU 16ms | 작업 집합 80.5MB, 전용 76.8MB
+   60.00s [10초] 프레임 0 | CPU 0ms | 작업 집합 80.4MB, 전용 76.8MB
