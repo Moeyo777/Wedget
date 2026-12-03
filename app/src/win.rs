@@ -12,7 +12,7 @@ use windows_sys::Win32::{
     UI::WindowsAndMessaging::*,
 };
 
-pub const TITLE: &str = "wedget";
+pub const TITLE: &str = "Wedget";
 
 /// "포커스 안 뺏기"를 원하는지(접힘 = 켬, 펼침·메뉴 = 끔). winit이 확장 스타일을 다시 계산하며 이 비트를 지우므로
 /// STYLECHANGING에서 이 값대로 되돌린다(측정: 시작 직후 접힌 상태인데 비트가 빠져 있었다).

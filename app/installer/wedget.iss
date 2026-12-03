@@ -7,10 +7,10 @@
 [Setup]
 ; AppId는 바꾸지 않는다: 업그레이드·제거가 같은 앱으로 알아보는 기준.
 AppId={{4E5D3391-8DEA-467A-9AA0-91134234004D}
-AppName=wedget
+AppName=Wedget
 AppVersion={#AppVersion}
-AppVerName=wedget {#AppVersion}
-AppPublisher=wedget
+AppVerName=Wedget {#AppVersion}
+AppPublisher=Wedget
 DefaultDirName={autopf}\wedget
 DisableProgramGroupPage=yes
 DisableDirPage=auto
@@ -22,7 +22,7 @@ OutputDir=..\..\dist
 OutputBaseFilename=wedget-{#AppVersion}-setup
 SetupIconFile=..\assets\icon\wedget.ico
 UninstallDisplayIcon={app}\wedget.exe
-UninstallDisplayName=wedget
+UninstallDisplayName=Wedget
 Compression=lzma2/max
 SolidCompression=yes
 WizardStyle=modern
@@ -34,8 +34,8 @@ Name: "korean"; MessagesFile: "compiler:Languages\Korean.isl"
 Name: "english"; MessagesFile: "compiler:Default.isl"
 
 [CustomMessages]
-korean.AutoStart=Windows를 시작할 때 wedget 실행
-english.AutoStart=Start wedget when Windows starts
+korean.AutoStart=Windows를 시작할 때 Wedget 실행
+english.AutoStart=Start Wedget when Windows starts
 
 [Tasks]
 Name: "autostart"; Description: "{cm:AutoStart}"; Flags: unchecked
@@ -47,14 +47,14 @@ Source: "..\assets\fonts\Pretendard-LICENSE.txt"; DestDir: "{app}\licenses"; Fla
 Source: "..\assets\fonts\SUIT-LICENSE.txt"; DestDir: "{app}\licenses"; Flags: ignoreversion
 
 [Icons]
-Name: "{autoprograms}\wedget"; Filename: "{app}\wedget.exe"
+Name: "{autoprograms}\Wedget";Filename: "{app}\wedget.exe"
 
 [Registry]
 ; 고른 사람만, 현재 사용자 시작 프로그램에. 제거하면 지운다.
 Root: HKCU; Subkey: "Software\Microsoft\Windows\CurrentVersion\Run"; ValueType: string; ValueName: "wedget"; ValueData: """{app}\wedget.exe"""; Flags: uninsdeletevalue; Tasks: autostart
 
 [Run]
-Filename: "{app}\wedget.exe"; Description: "{cm:LaunchProgram,wedget}"; Flags: nowait postinstall skipifsilent
+Filename: "{app}\wedget.exe"; Description: "{cm:LaunchProgram,Wedget}"; Flags: nowait postinstall skipifsilent
 
 [Code]
 const

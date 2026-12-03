@@ -17,7 +17,7 @@ const ITEMS: [(Choice, &str, &str, &str); 4] = [
     (Choice::Pick, "\u{F0E2}", "위젯 고르기", "Choose widgets"),
     (Choice::Reorder, "\u{E8AB}", "위치 바꾸기", "Rearrange"),
     (Choice::Reset, "\u{E7A7}", "위치 초기화", "Reset order"),
-    (Choice::Quit, "\u{E7E8}", "wedget 종료", "Quit wedget"),
+    (Choice::Quit, "\u{E7E8}", "Wedget 종료", "Quit Wedget"),
 ];
 const W: f32 = 200.0;
 const ROW: f32 = 32.0;

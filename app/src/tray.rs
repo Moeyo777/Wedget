@@ -59,7 +59,7 @@ fn add_icon(hwnd: HWND) {
     nid.uFlags = NIF_ICON | NIF_MESSAGE | NIF_TIP;
     nid.uCallbackMessage = WM_TRAY;
     nid.hIcon = app_icon();
-    for (d, c) in nid.szTip.iter_mut().zip("wedget".encode_utf16()) {
+    for (d, c) in nid.szTip.iter_mut().zip("Wedget".encode_utf16()) {
         *d = c;
     }
     unsafe { Shell_NotifyIconW(NIM_ADD, &nid) };
@@ -112,7 +112,7 @@ pub fn show_menu(h: HWND) {
         }
         AppendMenuW(menu, MF_POPUP, widgets as usize, wide(tr("위젯", "Widgets")).as_ptr());
         AppendMenuW(menu, MF_SEPARATOR, 0, std::ptr::null());
-        AppendMenuW(menu, MF_STRING, ID_QUIT, wide(tr("wedget 종료", "Quit wedget")).as_ptr());
+        AppendMenuW(menu, MF_STRING, ID_QUIT, wide(tr("Wedget 종료", "Quit Wedget")).as_ptr());
         let mut pt = POINT { x: 0, y: 0 };
         GetCursorPos(&mut pt);
         // 메뉴 밖을 누르면 닫히려면 메뉴 주인이 포그라운드여야 한다. 끝나면 원래 창·스타일로 돌려놓는다.
