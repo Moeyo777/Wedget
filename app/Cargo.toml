@@ -2,7 +2,7 @@
 # 의존성은 로컬 캐시로만 빌드한다(cargo build --offline). eframe은 레시피가 내부 동작에 기대므로 버전 고정.
 [package]
 name = "wedget"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 publish = false
 
