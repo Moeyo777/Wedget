@@ -1,4 +1,4 @@
-param([string]$Config, [string]$Ui = "", [int]$Warm = 8, [int]$Secs = 20, [string]$Exe = "C:\Users\User\Documents\wedget\app\target\release\wedget.exe", [string]$Log = "$env:TEMP\wedget-perf.log")
+param([string]$Config, [string]$Ui = "", [int]$Warm = 8, [int]$Secs = 20, [string]$Exe = "$PSScriptRoot\..\..\target\release\wedget.exe", [string]$Log = "$env:TEMP\wedget-perf.log")
 # Runs wedget with a config (UI-only test flags) and reports, over $Secs seconds after $Warm seconds of warm-up:
 # frames drawn per minute, frame CPU (ms per frame, max), process CPU, working set (avg, peak), private bytes, threads.
 # The app exits by itself (--exit), so the taskbar is restored normally.

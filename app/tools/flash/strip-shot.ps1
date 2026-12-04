@@ -6,7 +6,7 @@ while (Get-Process wedget -EA SilentlyContinue) { Start-Sleep 1 }
 $bd = Start-Process powershell -ArgumentList @("-NoProfile","-ExecutionPolicy","Bypass","-WindowStyle","Hidden","-File","$Dir\backdrop-z.ps1") -PassThru
 Start-Sleep 2
 $sw = [Diagnostics.Stopwatch]::StartNew()
-$q = Start-Process "C:\Users\User\Documents\wedget\app\target\release\wedget.exe" -ArgumentList @("--capturable", "--exit=7", "--config=$Config") -PassThru
+$q = Start-Process "$PSScriptRoot\..\..\target\release\wedget.exe" -ArgumentList @("--capturable", "--exit=7", "--config=$Config") -PassThru
 foreach ($t in $At) {
   while ($sw.ElapsedMilliseconds -lt $t) { Start-Sleep -Milliseconds 10 }
   $b = New-Object System.Drawing.Bitmap 130, 1400

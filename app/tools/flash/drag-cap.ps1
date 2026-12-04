@@ -7,7 +7,7 @@ while (Get-Process wedget -EA SilentlyContinue) { Start-Sleep 1 }
 (Get-Content "$PSScriptRoot\backdrop.ps1") -replace '\[int\]\$Gray = \d+', "[int]`$Gray = $Gray" -replace 'Rectangle 0, 150, 520, 650', 'Rectangle 0, 0, 1100, 1400' | Set-Content "$Dir\backdrop-z.ps1" -Encoding ascii
 $bd = Start-Process powershell -ArgumentList @("-NoProfile","-ExecutionPolicy","Bypass","-WindowStyle","Hidden","-File","$Dir\backdrop-z.ps1") -PassThru
 Start-Sleep 2
-$q = Start-Process "C:\Users\User\Documents\wedget\app\target\release\wedget.exe" -ArgumentList @("--capturable", "--exit=8", "--ui=reorder", "--config=$Config") -PassThru
+$q = Start-Process "$PSScriptRoot\..\..\target\release\wedget.exe" -ArgumentList @("--capturable", "--exit=8", "--ui=reorder", "--config=$Config") -PassThru
 Start-Sleep -Milliseconds 3000
 $old = [System.Windows.Forms.Cursor]::Position
 [System.Windows.Forms.Cursor]::Position = New-Object System.Drawing.Point $SX, $SY

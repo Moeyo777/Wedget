@@ -1,4 +1,4 @@
-param([string]$Exe = "C:\Users\User\Documents\wedget\app\target\release\wedget.exe", [string]$Config, [int]$Seconds = 10, [string]$Extra = "--none")
+param([string]$Exe = "$PSScriptRoot\..\..\..\app\target\release\wedget.exe", [string]$Config, [int]$Seconds = 10, [string]$Extra = "--none")
 # 창 장식 지직거림 재발 확인(wedget --focus-cycle과 짝): 자홍 배경 창 위에서 wedget이 실제 경로로 펼치기/접기(--focus-cycle)를 반복하는 동안
 # 알약 위쪽 6px 띠(투명이어야 하는 곳)를 연속 캡처해, 검정·자홍(과 둘의 섞임)이 아닌 픽셀이 있는 프레임을 센다.
 Add-Type -AssemblyName System.Windows.Forms, System.Drawing

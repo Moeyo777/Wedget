@@ -8,7 +8,7 @@ Add-Type -Name M -Namespace P -MemberDefinition '[DllImport("user32.dll")] publi
 while (Get-Process wedget -EA SilentlyContinue) { Start-Sleep 1 }
 $bd = Start-Process powershell -ArgumentList @("-NoProfile","-ExecutionPolicy","Bypass","-WindowStyle","Hidden","-File","$PSScriptRoot/backdrop.ps1") -PassThru
 Start-Sleep 2
-$q = Start-Process "C:\Users\User\Documents\wedget\app\target\release\wedget.exe" -ArgumentList @("--capturable", "--exit=22", "--config=$Config") -PassThru
+$q = Start-Process "$PSScriptRoot\..\..\target\release\wedget.exe" -ArgumentList @("--capturable", "--exit=22", "--config=$Config") -PassThru
 Start-Sleep 6
 $old = [System.Windows.Forms.Cursor]::Position
 $box = New-Object System.Drawing.Rectangle 0, 200, 442, 520

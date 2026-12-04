@@ -1,6 +1,6 @@
 param([string]$Dir, [string]$Config, [string]$Tag, [int]$Gray = 40, [int]$X = 100, [int]$Y = 440, [int]$W = 150, [int]$H = 100)
 # Usage (wedget closed, release build present):
-#   .\open-zoom.ps1 -Dir <empty out dir> -Config "C:\Users\User\Documents\wedget\app\tools\flash\icons.json" -Tag t1 -Gray 40 -X 90 -Y 250 -W 560 -H 520
+#   .\open-zoom.ps1 -Dir <empty out dir> -Config "C:\Users\User\Documents\github\wedget\app\tools\flash\icons.json" -Tag t1 -Gray 40 -X 90 -Y 250 -W 560 -H 520
 #   .\edge-check.ps1 -Dir <same dir> -Tag t1     # line-frames=0 is clean; bands assume the weather icon at (56,490), 1x scale, that -X/-Y, dark backdrop only
 # Opens the weather tile once by clicking wedget's own strip icon and captures only the tile area for ~600ms.
 Add-Type -AssemblyName System.Drawing, System.Windows.Forms
@@ -9,7 +9,7 @@ while (Get-Process wedget -EA SilentlyContinue) { Start-Sleep 1 }
 (Get-Content "$PSScriptRoot\backdrop.ps1") -replace '\[int\]\$Gray = \d+', "[int]`$Gray = $Gray" | Set-Content "$Dir\backdrop-z.ps1" -Encoding ascii
 $bd = Start-Process powershell -ArgumentList @("-NoProfile","-ExecutionPolicy","Bypass","-WindowStyle","Hidden","-File","$Dir\backdrop-z.ps1") -PassThru
 Start-Sleep 2
-$q = Start-Process "C:\Users\User\Documents\wedget\app\target\release\wedget.exe" -ArgumentList @("--capturable", "--exit=12", "--config=$Config") -PassThru
+$q = Start-Process "$PSScriptRoot\..\..\target\release\wedget.exe" -ArgumentList @("--capturable", "--exit=12", "--config=$Config") -PassThru
 Start-Sleep 6
 $old = [System.Windows.Forms.Cursor]::Position
 [System.Windows.Forms.Cursor]::Position = New-Object System.Drawing.Point 56, 490

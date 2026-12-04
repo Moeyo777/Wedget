@@ -8,7 +8,7 @@
 
 ## DayFlip이 쓰는 서비스 (읽기만)
 
-`C:\Users\User\Documents\dayflip\index.html` 확인 결과 Open-Meteo.
+`C:\Users\User\Documents\github\dayflip\index.html` 확인 결과 Open-Meteo.
 
 - 지오코딩: `https://geocoding-api.open-meteo.com/v1/search?name=...&count=5&language=<ko|en>&format=json`, 도시 번호로 다른 언어 이름: `/v1/get?id=...&language=...`
 - 날씨: `https://api.open-meteo.com/v1/forecast?latitude=..&longitude=..&current=temperature_2m,weather_code&timezone=auto`
@@ -103,4 +103,4 @@
 - https://open-meteo.com/en/docs/geocoding-api
 - https://api.met.no/doc/TermsOfService
 - https://openweathermap.org/faq
-- 로컬: `C:\Users\User\Documents\dayflip\index.html` (읽기만)
+- 로컬: `C:\Users\User\Documents\github\dayflip\index.html` (읽기만)
