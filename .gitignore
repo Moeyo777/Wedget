@@ -1,2 +1,15 @@
 ﻿target/
 dist/
+
+# 작업용 메모·조사·시제품 (로컬에만 보관, GitHub에는 올리지 않음)
+research/
+research_notes/
+reports/
+issues/
+prototypes/
+archive/
+GLOSSARY.md
+BUILD-ASSUMPTIONS.md
+cooldock-homepage-analysis.md
+widget-cleanup-before-after.png
+.impeccable/
