@@ -137,7 +137,7 @@ pub fn take_toggle() -> Option<String> {
 
 /// 설정의 Dock 칸 목록(id 순서)대로 위젯을 만든다. 목록에 없는 위젯은 만들지 않는다(스레드·메모리를 아낀다).
 pub fn default_set() -> Vec<(String, Box<dyn Widget>)> {
-    let cfg = crate::config::load();
+    let cfg = crate::config::load_at_start();
     cfg.dock.iter().filter_map(|id| Some((id.clone(), make(id, &cfg)?))).collect()
 }
 
