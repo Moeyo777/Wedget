@@ -1,14 +1,24 @@
 <img src="docs/icon.png" width="96" alt="Wedget logo">
 
-# Wedget
+# Wedget: a widget bar for the left edge of your Windows screen
 
-A quiet widget bar for Windows. It rests at the middle of the left edge of your screen and keeps clocks, weather, music, battery and timers one glance away.
+Skip a song. Turn down one loud app. Check the hourly weather. Start a focus timer.
+
+It's all on one translucent glass bar. Pick from 33 widgets, then drag them into order.
+
+And it stays out of your way:
+
+- Hides during full-screen games and videos, then comes back
+- Lets clicks around it reach the window behind
+- Stays light: redraws only when something on screen changes
+
+Free for Windows 11. No account, no tracking, no admin rights needed.
+
+Download the latest installer from [**Releases**](https://github.com/Moeyo777/Wedget/releases/latest).
 
 ![Wedget widget picker](docs/picker.png)
 
 **The name** blends *widget* and *wedge*: small widgets wedged into the edge of your screen.
-
-Download the latest installer from [**Releases**](https://github.com/Moeyo777/Wedget/releases/latest).
 
 ## Features
 
@@ -21,10 +31,6 @@ Download the latest installer from [**Releases**](https://github.com/Moeyo777/We
   - **Apps and files:** favorite apps, downloads and recent files.
   - **System:** volume and sound output, per-app volume, quick settings (Wi-Fi, Bluetooth, night light), battery, CPU graph, CPU ring, storage and network.
   - **Productivity:** timer, stopwatch, focus (Pomodoro) and a water reminder.
-- **Stays out of the way:**
-  - It hides itself while a full-screen game or video is playing, and comes back when it ends.
-  - Clicks on the empty space around the bar go straight to the window behind it.
-- **Light:** it redraws only when something on screen changes.
 - **Korean and English:** follows your Windows display language.
 
 ## How to use
